@@ -16,3 +16,7 @@ data/*.json
 archive/
 !archive/.gitkeep
 
+# Local docs — excluded from GitHub repository
+docs/
+
+
