@@ -101,6 +101,9 @@ ai_guard_kompres/
 ## 👨‍💻 Author(s) / Contributor(s)
 
 - **Wicaksono Hanif Supriyanto**
+- **Michael Aristyo R.**
+- **Liddieni Hanifa**
+- **Sydel Vania**
 
 ## 📚 References & Attribution
 
